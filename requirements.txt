@@ -1,0 +1,10 @@
+# Core chess brain — board state, legal moves, SAN parsing
+python-chess>=1.999
+
+# Offline text-to-speech (uses macOS NSSpeechSynthesizer under the hood)
+pyttsx3>=2.90
+
+# --- Speech-to-text (added in step 3, mic input) ---
+# Uncomment when you wire up the microphone:
+# vosk>=0.3.45
+# sounddevice>=0.4.6
